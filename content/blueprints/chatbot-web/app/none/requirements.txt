@@ -12,13 +12,13 @@
 # missing package at the first model call rather than at startup.
 #
 # The three, so the pin for whichever you move to is here rather than looked up under pressure:
-#   anthropic==2.8.0   openai==2.51.0   google-genai==2.16.0
-anthropic==2.8.0  # agentarch:provider-sdk
-fastapi==0.163.1
-uvicorn[standard]==0.54.0
-pydantic==2.14.3
-PyYAML==6.0.3
-httpx==0.28.1
+#   anthropic==2.17.0   openai==2.51.0   google-genai==2.16.0
+anthropic==2.17.0  # agentarch:provider-sdk
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+PyYAML==6.0.4
+httpx==0.29.0
 
 # Tests. In this file rather than a separate requirements-dev.txt, so `pip install -r` gives you a
 # project whose tests run — a suite you have to work out how to install is a suite that stops
